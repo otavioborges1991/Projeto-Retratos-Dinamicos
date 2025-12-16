@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retratos Dinâmicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="carregar()">
+    <header>
+        <h1>Retratos Dinâmicos</h1>
+    </header>
+    <main>
+        <div>
+            <fieldset>
+                <legend>Suas informações, Sexo e Data de nascimento</legend>
+                <div id="sexo">
+                    <div class="nomes">
+                        <label for="masculino">Masculino</label>
+                        <label for="feminino">Feminino</label>
+                    </div>
+                    <div class="valores">
+                        <input type="radio" name="sexo" id="masculino" value="masculino" checked>
+                        <input type="radio" name="sexo" id="feminino" value="feminino">
+                    </div>
+                </div>
+                <div class="flex-column">
+                    <input type="number" name="ano-nascimento" id="ano-nascimento" placeholder="Ano de Nascimento" required>
+                    <input type="submit" value="Verificar" onclick="verificar()">
+                </div>
+            </fieldset>
+        </div>
+        <div>
+            <img src="imagens/placeholder.png" alt="imagem" id="imagem"> 
+        </div>
+        <aside id="faixa"></aside>
+    </main>
+    <footer>
+        <p>&copy; Otavio Vinicios Borges</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
